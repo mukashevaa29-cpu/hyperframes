@@ -215,4 +215,5 @@ ep.floor(s, 0.3, 0.0)
 
 # ---------------------------------------------------------------- ending
 ep.ending(cut(117), 120)
+ep.hook("*CHERNOBYL* EXPLODES", "APRIL 26, 1986")
 ep.write(red=["chernobyl", "reactor", "fire", "metal", "radiation", "lifetime", "trick", "blood", "twenty-eight"])

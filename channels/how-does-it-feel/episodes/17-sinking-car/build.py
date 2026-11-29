@@ -239,4 +239,5 @@ ep.cue("underwater_muffle.mp3", s, 0.6)
 
 # ---------------------------------------------------------------- ending
 ep.ending(cut(127), 130)
+ep.hook("YOUR CAR IS *SINKING*", "60 SECONDS TO GET OUT")
 ep.write(red=["sinks", "control", "railing", "water", "airbag", "floats", "freezing", "fast", "move", "horse", "nothing", "dead", "chin", "dark", "breath", "seatbelt", "window", "out", "minute", "told"])

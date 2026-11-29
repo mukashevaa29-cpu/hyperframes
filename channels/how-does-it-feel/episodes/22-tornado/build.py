@@ -217,4 +217,5 @@ ep.floor(s, 0.3, 0.0)
 
 # ---------------------------------------------------------------- ending
 ep.ending(cut(127), 130)
+ep.hook("PICKED UP BY A *TORNADO*", "MISSOURI · 2006")
 ep.write(red=["tornado", "green", "wail", "train", "shake", "explode", "head", "floor", "metal", "fence", "field", "alive", "survived", "flight", "first"])

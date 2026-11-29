@@ -259,4 +259,5 @@ ep.floor(s, 0.2, 0.0)
 
 # ---------------------------------------------------------------- ending
 ep.ending(cut(122), 125)
+ep.hook("BURIED *ALIVE*", "6 FEET UNDER")
 ep.write(red=["buried", "darkness", "wood", "coffin", "under", "scream", "air", "calm", "panic", "faster", "carbon", "pounding", "numb", "nails", "bell", "help", "slows"])

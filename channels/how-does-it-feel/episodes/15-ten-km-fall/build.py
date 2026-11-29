@@ -236,4 +236,5 @@ ep.floor(s, 0.25, 0.0)
 
 # ---------------------------------------------------------------- ending
 ep.ending(cut(118), 121)
+ep.hook("10 KM FALL. *NO PARACHUTE*", "JANUARY 26, 1972")
 ep.write(red=["parachute", "bomb", "apart", "breathe", "trapped", "fall", "down", "mountainside", "screaming", "fractured", "broken", "crushed", "alive", "survived", "coma"])

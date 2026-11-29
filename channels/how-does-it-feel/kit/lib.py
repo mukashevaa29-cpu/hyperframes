@@ -149,6 +149,7 @@ class Episode:
         self.J, self.scenes, self.fx, self.cues = [], [], [], []
         self.shake_rnd = random.Random(77)
         self.end = None
+        self.hook_cfg = None
 
     # timing
     def W(self, i):
@@ -396,11 +397,31 @@ class Episode:
             self.js(f'tl.fromTo("#c{k:02d} .ct",{{scale:1.1}},{{scale:1,duration:0.1,ease:"power2.out",immediateRender:false}},{st:.3f});')
         return "".join(caps)
 
+    # ------------------------------------------------------------ hook title
+    def hook(self, title, sub=""):
+        """Topic title on screen from frame 0 (and the thumbnail) until the hook sentence ends.
+        title may wrap one word in *stars* to colour it red. Also adds a hard hit at t=0 so the first frame stops the thumb."""
+        self.hook_cfg = (title, sub)
+        self.cue("impact-bass-1.mp3", 0.0, 0.85)
+
+    def _hook_html(self):
+        if not self.hook_cfg:
+            return ""
+        title, sub = self.hook_cfg
+        title = re.sub(r"\*(.+?)\*", r'<span class="r">\1</span>', title)
+        i = next(k for k in range(4, len(self.words)) if re.search(r"[.?!]$", self.words[k]["w"]))
+        until = round(self.WE(i) + 0.25, 3)
+        self.js(f'tl.fromTo("#hook .hk",{{scale:1.06}},{{scale:1,duration:0.35,ease:"power2.out",immediateRender:false}},0);')
+        self.js(f'tl.to("#hook",{{opacity:0,y:-20,duration:0.25,ease:"power1.in"}},{until - 0.25:.3f});')
+        subh = f'<div class="hks">{sub}</div>' if sub else ""
+        return (f'<div id="hook" class="clip" data-start="0" data-duration="{until:.3f}" data-track-index="21">'
+                f'<div class="hk">{title}</div>{subh}</div>')
+
     # ------------------------------------------------------------ output
     def write(self, red=(), hard_breaks=()):
         assert self.end, "call ep.ending(...) last"
         D = round(self.end, 3)
-        caps = self.captions(red, hard_breaks)
+        caps = self.captions(red, hard_breaks) + self._hook_html()
         scene_html = []
         for k, sc in enumerate(self.scenes):
             canvas = f'<canvas id="{sc["id"]}-fx" class="sfx" width="1080" height="1920"></canvas>' if sc["fx"] else ""

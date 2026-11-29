@@ -291,4 +291,5 @@ ep.floor(s, 0.2, 0.0)
 
 # ---------------------------------------------------------------- ending
 ep.ending(cut(118), 121)
+ep.hook("STUCK *UPSIDE DOWN*", "NUTTY PUTTY CAVE · 2009")
 ep.write(red=["stuck", "dead", "upside", "down", "forward", "back", "blood", "ribs", "gravity", "rescuers", "breaks", "heart", "concrete", "inside"])

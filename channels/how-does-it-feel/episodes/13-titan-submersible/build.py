@@ -239,4 +239,5 @@ ep.floor(s, 0.0, 0.0)
 
 # ---------------------------------------------------------------- ending
 ep.ending(cut(125), 128)
+ep.hook("INSIDE THE *TITAN* SUB", "JUNE 18, 2023")
 ep.write(red=["titan", "five", "minivan", "seats", "window", "controller", "titanic", "black", "hull", "pressure", "stop", "implodes", "millisecond", "pain", "thing"])

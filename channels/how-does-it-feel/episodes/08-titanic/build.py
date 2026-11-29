@@ -182,4 +182,5 @@ ep.floor(s, 0.0, 0.0)
 
 # ---------------------------------------------------------------- ending
 ep.ending(cut(116), 119)
+ep.hook("THE *TITANIC* SINKS", "APRIL 15, 1912")
 ep.write(red=["titanic", "lifeboats", "jump", "cold", "knives", "breathing", "warm", "screaming", "quiet"])

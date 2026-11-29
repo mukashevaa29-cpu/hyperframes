@@ -387,4 +387,5 @@ ep.floor(s, 0.25, 0.0)
 
 # ---------------------------------------------------------------- ending
 ep.ending(cut(172), 175)
+ep.hook("BURNED AT THE *STAKE*", "MEDIEVAL EUROPE")
 ep.write(red=["stake", "torch", "fire", "chain", "strange", "smoke", "heart", "conscious", "flames"])

@@ -243,4 +243,5 @@ ep.floor(W(120), 0.2, 0.0, 1.0)
 
 # ---------------------------------------------------------------- ending
 ep.ending(cut(123), 126)
+ep.hook("FALLING INTO *LAVA*", "1,200 °C")
 ep.write(red=["lava", "slip", "molten", "sink", "don't", "denser", "fire", "heat", "throat", "sulfur", "acid", "steam", "blackens", "stick", "swim", "climb", "anything"])

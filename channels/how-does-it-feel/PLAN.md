@@ -60,3 +60,9 @@ Owner asked for a story set-up ("предыстория") after the hook, like t
 "you're accused / you're on the table / you step inside" before the ordeal. Keep "How does it feel? When…" in the first 2 s.
 Facts: wheel used in Europe into the 1800s; anesthesia awareness up to ~1 in 1,000; Orfield anechoic chamber, Minneapolis,
 99.99% absorption (no hard "45 minutes" claim); Matt Suter, Missouri 2006, ~398 m.
+
+## Hook title (2026-11-29, after first analytics: 53.5% viewed vs 46.5% swiped)
+
+Every episode now calls `ep.hook("TOPIC *KEYWORD*", "SUBLINE")` before `ep.write`: a big topic title under the
+"HOW DOES IT FEEL?" caption from frame 0 (so the feed preview and thumbnail say what the video is) until the hook
+sentence ends, plus a hard impact at t=0. Applied to 04–22 (01–03 were already published).

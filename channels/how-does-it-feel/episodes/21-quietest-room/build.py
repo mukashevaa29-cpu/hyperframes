@@ -198,4 +198,5 @@ ep.floor(s, 0.0, 0.0)
 
 # ---------------------------------------------------------------- ending
 ep.ending(cut(132), 135)
+ep.hook("THE *QUIETEST* ROOM", "ON EARTH")
 ep.write(red=["quietest", "foam", "floor", "sound", "closes", "silent", "peaceful", "heartbeat", "drum", "ears", "creaking", "balance", "down", "music", "voices", "out", "lights"])

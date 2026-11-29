@@ -212,4 +212,5 @@ ep.floor(s, 0.0, 0.0)
 
 # ---------------------------------------------------------------- ending
 ep.ending(cut(122), 125)
+ep.hook("AWAKE IN *SURGERY*", "BUT YOU CAN'T MOVE")
 ep.write(red=["surgery", "ten", "voices", "monitor", "metal", "can't", "paralyzed", "sleep", "scalpel", "skin", "scream", "twitch", "racing", "notices", "everything", "end", "under"])

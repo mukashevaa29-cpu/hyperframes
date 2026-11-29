@@ -244,4 +244,5 @@ ep.floor(s, 0.45, 0.0)
 
 # ---------------------------------------------------------------- ending
 ep.ending(cut(157), 160)
+ep.hook("SPACE WITHOUT A *SUIT*", "15 SECONDS TO LIVE")
 ep.write(red=["space", "suit", "breath", "boil", "lungs", "brain", "nasa", "seconds", "survived", "undone"])

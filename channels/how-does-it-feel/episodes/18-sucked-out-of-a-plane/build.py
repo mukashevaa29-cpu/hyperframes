@@ -239,4 +239,5 @@ ep.floor(s, 0.0, 0.0)
 
 # ---------------------------------------------------------------- ending
 ep.ending(cut(144), 147)
+ep.hook("SUCKED OUT OF A *PLANE*", "5 KM UP · 1990")
 ep.write(red=["window", "blows", "wrong", "small", "rushes", "pulled", "legs", "seventeen", "wind", "grabs", "blue", "dead", "go", "lands", "survive", "again", "quiet"])

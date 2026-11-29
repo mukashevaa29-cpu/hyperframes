@@ -244,4 +244,5 @@ for t in (s, s + 1.2):
 
 # ---------------------------------------------------------------- ending
 ep.ending(cut(115), 118)
+ep.hook("11 DAYS *WITHOUT SLEEP*", "A WORLD RECORD")
 ep.write(red=["sleep", "record", "nap", "focusing", "clumsy", "moody", "person", "football", "pieces", "open", "tremble", "slurs", "awake", "blank", "sentence", "yours", "eyes"])

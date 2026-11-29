@@ -209,4 +209,5 @@ ep.floor(s, 0.3, 0.0)
 
 # ---------------------------------------------------------------- ending
 ep.ending(cut(137), 140)
+ep.hook("THE DINOSAUR *ASTEROID*", "66 MILLION YEARS AGO")
 ep.write(red=["asteroid", "dinosaurs", "flash", "sun", "earthquake", "wave", "soot", "species"], hard_breaks={11})

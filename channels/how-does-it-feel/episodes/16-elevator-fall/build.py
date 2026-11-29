@@ -247,4 +247,5 @@ ep.floor(s, 0.3, 0.0)
 
 # ---------------------------------------------------------------- ending
 ep.ending(cut(128), 131)
+ep.hook("ELEVATOR FALLS *75 FLOORS*", "EMPIRE STATE BUILDING · 1945")
 ep.write(red=["falls", "empire", "bomber", "fire", "burned", "cables", "snap", "drop", "spring", "cushion", "broken", "alive", "survived"])

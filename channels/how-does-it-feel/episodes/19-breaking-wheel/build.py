@@ -241,4 +241,5 @@ ep.floor(s, 0.3, 0.0)
 
 # ---------------------------------------------------------------- ending
 ep.ending(cut(140), 143)
+ep.hook("BROKEN ON THE *WHEEL*", "MEDIEVAL EXECUTION")
 ep.write(red=["wheel", "murder", "guilty", "square", "tighter", "iron", "bones", "shins", "thighs", "arms", "away", "pole", "cold", "stones", "breathe", "days", "warning"])

@@ -203,4 +203,5 @@ ep.floor(s, 0.25, 0.0)
 
 # ---------------------------------------------------------------- ending
 ep.ending(cut(127), 130)
+ep.hook("EVEREST *DEATH ZONE*", "ABOVE 8,000 M")
 ep.write(red=["everest", "death", "oxygen", "heart", "lungs", "brain", "voices", "black", "warm", "rest", "mountain"])
