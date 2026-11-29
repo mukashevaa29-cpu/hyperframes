@@ -172,7 +172,7 @@ drift = '<path id="s11-snow" d="M -40 1600 Q 200 1530 420 1570 Q 640 1520 860 15
 svg = ridge(1560) + climber("m11", 540, 1560, 0.75, pose=dict(uarmL=10, farmL=0, uarmR=-10, farmR=0, thighL=0, shinL=0)) + drift
 ep.scene("s11", s, e, svg, origin="50% 65%", drift=0.025, fx=[(s, e, "ash", dict(SNOW, n=140))])
 ep.js(f'tl.to("#m11",{{y:150,duration:0.8,ease:"power2.inOut"}},{W(100) - 0.1:.3f});')
-ep.rot("#m11-thighL", W(100) - 0.1, 0.8, "rotate(14) scale(1,0.32)")
+ep.js(f'tl.fromTo("#m11-thighL",{{attr:{{transform:"rotate(0) scale(1,1)"}}}},{{attr:{{transform:"rotate(14) scale(1,0.32)"}},duration:0.8,ease:"power2.inOut",immediateRender:false}},{W(100) - 0.1:.3f});')
 ep.js(f'tl.to("#m11-head",{{attr:{{transform:"rotate(22,0,-492)"}},duration:1.2,ease:"sine.inOut"}},{W(107):.3f});')
 ep.js(f'tl.fromTo("#s11-snow",{{y:60}},{{y:-60,duration:{e - s:.3f},ease:"none",immediateRender:false}},{s:.3f});')
 ep.floor(s, 0.0, 0.0)
