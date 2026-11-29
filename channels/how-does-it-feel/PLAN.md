@@ -53,3 +53,10 @@ Facts kept conservative: Vulović 26 Jan 1972, 10,160 m, sole survivor of 28; Be
 sinking car floats ~1 min, door load ~500 kg, "seatbelt off, window open, get out"; BA 5390 10 Jun 1990, ~5.3 km, 84 of 90 bolts undersized, ~20 min, survived.
 Gotcha: tweening x/y/rotation with svgOrigin on a group nested inside a translated/scaled group misplaces it; tween `attr:{transform:"translate() rotate(a cx cy)"}` instead.
 ElevenLabs Music rejects plans that echo famous titles (e.g. "vertigo") as copyrighted_material_detected; reword the style.
+
+## Batch 5 (owner picked 2026-11-29): 19 breaking wheel · 20 awake in surgery · 21 quietest room · 22 tornado
+
+Owner asked for a story set-up ("предыстория") after the hook, like their Russian breaking-wheel short: 2-3 lines of
+"you're accused / you're on the table / you step inside" before the ordeal. Keep "How does it feel? When…" in the first 2 s.
+Facts: wheel used in Europe into the 1800s; anesthesia awareness up to ~1 in 1,000; Orfield anechoic chamber, Minneapolis,
+99.99% absorption (no hard "45 minutes" claim); Matt Suter, Missouri 2006, ~398 m.

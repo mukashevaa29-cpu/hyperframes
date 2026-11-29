@@ -1,0 +1,47 @@
+{
+  "global": [
+    "minimal psychological horror cinematic score",
+    "instrumental",
+    "dramatic and intriguing until the very end",
+    "deep sub bass",
+    "eerie silence and isolation"
+  ],
+  "negative": ["vocals", "happy", "upbeat", "EDM", "major key"],
+  "sections": [
+    {
+      "name": "Heartbeat",
+      "until_word": 14,
+      "styles": ["deep heartbeat thump", "high eerie ringing", "dread"]
+    },
+    {
+      "name": "The chamber",
+      "until_word": 45,
+      "styles": ["sparse clinical synth", "mysterious low pad", "ticking"]
+    },
+    {
+      "name": "Silence",
+      "until_word": 54,
+      "styles": ["almost nothing", "faint airy tone", "unsettling calm"]
+    },
+    {
+      "name": "Body",
+      "until_word": 98,
+      "styles": ["amplified heartbeat percussion", "breathy textures", "rising unease"]
+    },
+    {
+      "name": "Hallucination",
+      "until_word": 126,
+      "styles": [
+        "warped music box",
+        "whispery reversed textures without words",
+        "disorienting climax"
+      ]
+    },
+    { "name": "Lights out", "until_word": 135, "styles": ["sudden drop", "single low drone"] },
+    {
+      "name": "Darkness",
+      "until": "end",
+      "styles": ["one low drone fading", "ends in total silence"]
+    }
+  ]
+}

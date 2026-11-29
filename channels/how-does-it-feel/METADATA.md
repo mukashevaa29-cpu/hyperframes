@@ -171,6 +171,42 @@ Title ≤ 100 characters, the brand phrase first. Put 3–5 hashtags in the desc
 - **Description:** June 10, 1990. At about five kilometers up, the cockpit windscreen blows out and the captain is pulled through it. For twenty minutes his crew holds his legs until the plane lands. He survived.
 - **Hashtags:** #howdoesitfeel #aviation #survival #truestory #pilot #shorts
 
+## 19 Broken on the Wheel
+
+- **Title:** How Does It Feel to Be Broken on the Wheel? ☸️
+- **Alt:**
+  - The Medieval Execution That Lasted for Days
+  - Why They Left the Body on the Wheel for Weeks
+- **Description:** Accused of murder, found guilty, tied to a wooden wheel in the town square. Bone by bone, then raised on a pole for the whole town to see. Europe's breaking wheel, second by second.
+- **Hashtags:** #howdoesitfeel #medieval #darkhistory #execution #history #shorts
+
+## 20 Awake During Surgery
+
+- **Title:** How Does It Feel to Wake Up in the Middle of Surgery? 😨
+- **Alt:**
+  - Paralyzed but Awake: You Feel the Scalpel
+  - It Happens to Up to 1 in 1,000 Patients
+- **Description:** The anesthesia paralyzes your body but doesn't put you to sleep. You hear the monitors, you feel the scalpel, and you can't move a finger. Anesthesia awareness, second by second.
+- **Hashtags:** #howdoesitfeel #surgery #anesthesia #medical #scary #shorts
+
+## 21 The Quietest Room in the World
+
+- **Title:** How Does It Feel to Be in the Quietest Room in the World? 🤫
+- **Alt:**
+  - In Total Silence You Start to Hear Your Own Blood
+  - Why People Can't Stand the World's Quietest Room
+- **Description:** A chamber in Minneapolis that swallows 99.99% of all sound. First you hear your heartbeat, then your blood, then your joints, and then your brain starts making sounds up.
+- **Hashtags:** #howdoesitfeel #silence #science #psychology #didyouknow #shorts
+
+## 22 Picked Up by a Tornado
+
+- **Title:** How Does It Feel When a Tornado Picks You Up? 🌪️
+- **Alt:**
+  - He Was Carried 398 Meters by a Tornado and Survived
+  - The Farthest Anyone Has Flown in a Tornado
+- **Description:** Missouri, 2006. A 19-year-old at his grandmother's trailer is knocked out by a flying lamp, lifted by a tornado and dropped in a field 398 meters away. Alive.
+- **Hashtags:** #howdoesitfeel #tornado #survival #truestory #weather #shorts
+
 ## Channel-wide
 
 - **Pinned comment idea:** "Which one should we cover next? 👇" (drives comments, and comments push Shorts).

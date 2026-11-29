@@ -1,0 +1,39 @@
+{
+  "global": [
+    "clinical psychological horror cinematic score",
+    "instrumental",
+    "dramatic and intriguing until the very end",
+    "deep sub bass",
+    "claustrophobic paralysis dread"
+  ],
+  "negative": ["vocals", "happy", "upbeat", "EDM", "major key"],
+  "sections": [
+    {
+      "name": "Cold open",
+      "until_word": 13,
+      "styles": ["heart monitor pulse", "cold sterile synth drone", "dread"]
+    },
+    {
+      "name": "Going under",
+      "until_word": 28,
+      "styles": ["calm hospital ambience", "slowing soft piano", "drifting"]
+    },
+    {
+      "name": "Awareness",
+      "until_word": 67,
+      "styles": ["muffled distorted textures", "creeping dissonant strings", "rising panic"]
+    },
+    {
+      "name": "The cut",
+      "until_word": 95,
+      "styles": ["piercing strings", "pounding heartbeat drums", "silent scream climax"]
+    },
+    { "name": "Truth", "until_word": 116, "styles": ["cold minimal pulse", "unsettling calm"] },
+    { "name": "Under", "until_word": 125, "styles": ["everything slows", "deep fading drone"] },
+    {
+      "name": "Darkness",
+      "until": "end",
+      "styles": ["one low drone fading", "ends in total silence"]
+    }
+  ]
+}

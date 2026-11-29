@@ -1,0 +1,43 @@
+{
+  "global": [
+    "epic storm disaster cinematic score",
+    "instrumental",
+    "dramatic and intriguing until the very end",
+    "deep sub bass",
+    "howling wind energy"
+  ],
+  "negative": ["vocals", "happy", "upbeat", "EDM", "major key"],
+  "sections": [
+    {
+      "name": "In the air",
+      "until_word": 10,
+      "styles": ["chaotic swirling strings", "huge drums", "wind"]
+    },
+    {
+      "name": "Calm before",
+      "until_word": 28,
+      "styles": ["eerie small-town calm", "low ominous drone", "distant thunder rumble"]
+    },
+    {
+      "name": "Approach",
+      "until_word": 58,
+      "styles": ["relentless building percussion", "rising brass", "panic"]
+    },
+    {
+      "name": "Flight",
+      "until_word": 93,
+      "styles": ["massive climax", "spinning string ostinato", "pounding taiko"]
+    },
+    {
+      "name": "Alive",
+      "until_word": 116,
+      "styles": ["emotional relief strings", "awe", "bittersweet"]
+    },
+    { "name": "Memory", "until_word": 130, "styles": ["fading", "single low cello", "quiet"] },
+    {
+      "name": "Darkness",
+      "until": "end",
+      "styles": ["one low drone fading", "ends in total silence"]
+    }
+  ]
+}
