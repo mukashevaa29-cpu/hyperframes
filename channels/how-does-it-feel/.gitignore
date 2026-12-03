@@ -9,3 +9,4 @@ episodes/*/audio/vo.mp3
 episodes/*/audio/music.mp3
 branding/*.png
 branding/render.cjs
+episodes/*/audio/alt/

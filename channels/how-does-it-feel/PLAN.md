@@ -66,3 +66,10 @@ Facts: wheel used in Europe into the 1800s; anesthesia awareness up to ~1 in 1,0
 Every episode now calls `ep.hook("TOPIC *KEYWORD*", "SUBLINE")` before `ep.write`: a big topic title under the
 "HOW DOES IT FEEL?" caption from frame 0 (so the feed preview and thumbnail say what the video is) until the hook
 sentence ends, plus a hard impact at t=0. Applied to 04–22 (01–03 were already published).
+
+## Batch 6 (owner picked 2026-12-03): 23 blood eagle · 24 torn by four horses (Damiens, 1757)
+
+The owner supplied their own music track (a SoundCloud hardtekk edit, ~143 BPM, drop at ~14 s). It is NOT stored in the repo
+(likely third-party copyright). `kit/mix.py` now takes `[music [delay [volume [out]]]]` so a supplied track can be laid in with
+its drop on a story beat. Each episode is delivered twice: with the owner's track, and with an ElevenLabs track in the same style
+(`music.json`, safe from Content ID), muxed onto the same render.

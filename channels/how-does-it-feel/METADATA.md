@@ -207,6 +207,25 @@ Title ≤ 100 characters, the brand phrase first. Put 3–5 hashtags in the desc
 - **Description:** Missouri, 2006. A 19-year-old at his grandmother's trailer is knocked out by a flying lamp, lifted by a tornado and dropped in a field 398 meters away. Alive.
 - **Hashtags:** #howdoesitfeel #tornado #survival #truestory #weather #shorts
 
+## 23 The Blood Eagle
+
+- **Title:** How Does It Feel to Get the Viking Blood Eagle? 🦅
+- **Alt:**
+  - The Most Brutal Viking Execution (If It Was Real)
+  - Ragnar's Sons Took Revenge With the Blood Eagle
+- **Description:** England, 867. King Aella threw Ragnar into a pit of snakes. His sons came back for revenge. The blood eagle as the sagas describe it, and why some historians think it never happened.
+- **Hashtags:** #howdoesitfeel #vikings #bloodeagle #darkhistory #ragnar #shorts
+- **Note:** a saga legend, disputed by historians; the video says so.
+
+## 24 Torn Apart by Four Horses
+
+- **Title:** How Does It Feel to Be Torn Apart by Four Horses? 🐎
+- **Alt:**
+  - He Scratched the King. Four Horses Tore Him Apart
+  - The Execution That Took Almost an Hour: Paris, 1757
+- **Description:** Paris, 1757. Robert-François Damiens barely scratched King Louis XV with a knife. His punishment: sulfur, molten lead, and four horses pulling in four directions for almost an hour.
+- **Hashtags:** #howdoesitfeel #darkhistory #execution #france #history #shorts
+
 ## Channel-wide
 
 - **Pinned comment idea:** "Which one should we cover next? 👇" (drives comments, and comments push Shorts).
