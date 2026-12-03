@@ -226,6 +226,25 @@ Title ≤ 100 characters, the brand phrase first. Put 3–5 hashtags in the desc
 - **Description:** Paris, 1757. Robert-François Damiens barely scratched King Louis XV with a knife. His punishment: sulfur, molten lead, and four horses pulling in four directions for almost an hour.
 - **Hashtags:** #howdoesitfeel #darkhistory #execution #france #history #shorts
 
+## 25 The Bamboo Torture
+
+- **Title:** How Does It Feel When Bamboo Grows Through Your Body? 🎋
+- **Alt:**
+  - The Bamboo Torture: Legend or Real?
+  - A Plant That Grows a Meter a Day... Through You
+- **Description:** A legend from the jungles of Asia: prisoners tied face down over young bamboo shoots that grow almost a meter a day. No one has ever proved it was really used, but a TV experiment on a gel dummy showed the bamboo goes right through.
+- **Hashtags:** #howdoesitfeel #bamboo #legend #darkhistory #mythbusters #shorts
+- **Note:** a legend, not a documented practice. The video says so; keep the title a question.
+
+## 26 The Water Drop Torture
+
+- **Title:** How Does It Feel When a Single Drop of Water Breaks Your Mind? 💧
+- **Alt:**
+  - The Water Drop Torture: Why It Was Never Chinese
+  - One Drop. Every Few Seconds. For Hours.
+- **Description:** Italy, the 1500s. A lawyer described a torture with nothing but a bucket and a table: one drop on your forehead, on no schedule you can predict. The "Chinese" name came much later, from a Harry Houdini magic trick.
+- **Hashtags:** #howdoesitfeel #darkhistory #psychology #houdini #history #shorts
+
 ## Channel-wide
 
 - **Pinned comment idea:** "Which one should we cover next? 👇" (drives comments, and comments push Shorts).

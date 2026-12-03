@@ -1,0 +1,41 @@
+{
+  "global": [
+    "dark hardtekk",
+    "hard techno",
+    "instrumental",
+    "around 143 bpm",
+    "distorted pounding kick",
+    "aggressive and hypnotic",
+    "deep sub bass",
+    "dramatic and intriguing until the very end"
+  ],
+  "negative": ["vocals", "happy", "cheerful", "major key", "lyrics"],
+  "sections": [
+    {
+      "name": "Intro",
+      "until_word": 39,
+      "styles": [
+        "cold dungeon atmosphere build-up",
+        "dripping water texture",
+        "filtered kick",
+        "rising tension"
+      ]
+    },
+    {
+      "name": "Drop",
+      "until_word": 107,
+      "styles": [
+        "full hardtekk drop",
+        "relentless distorted kick",
+        "screeching lead",
+        "maximum energy"
+      ]
+    },
+    {
+      "name": "Break",
+      "until_word": 128,
+      "styles": ["breakdown", "suspenseful pad", "heartbeat kick"]
+    },
+    { "name": "Final", "until": "end", "styles": ["last hard drop then sudden cut to silence"] }
+  ]
+}
