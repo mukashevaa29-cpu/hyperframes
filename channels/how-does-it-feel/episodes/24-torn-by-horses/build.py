@@ -8,8 +8,14 @@ ep = Episode(__file__)
 W, WE, cut = ep.W, ep.WE, ep.cut
 GOLD, GOLD_CORE = "#E8B040", "#FFE08A"
 X_POSE = dict(uarmL=135, farmL=0, uarmR=-135, farmR=0, thighL=28, shinL=0, thighR=-28, shinR=0)
-HORSE = ("M -200 40 L -180 -140 Q -200 -260 -140 -300 L 140 -310 Q 200 -360 220 -440 L 200 -500 Q 220 -540 270 -520 L 340 -460 Q 360 -420 320 -400 L 280 -390 "
-         "Q 260 -300 230 -260 L 220 -140 L 240 40 L 200 40 L 180 -130 L 140 -180 L -80 -180 L -120 -130 L -140 40 Z M -200 -270 Q -260 -220 -250 -120")
+HORSE = ("M -150 -110 Q -150 -150 -100 -150 L 80 -150 Q 110 -160 140 -220 L 170 -260 Q 185 -275 200 -265 L 240 -205 Q 250 -190 235 -182 "
+         "L 205 -190 Q 170 -190 150 -150 L 130 -100 Q 120 -70 110 -70 L 105 0 L 90 0 L 88 -60 L 70 -60 L 68 0 L 53 0 L 52 -62 L -90 -62 "
+         "L -95 0 L -110 0 L -112 -65 L -128 -68 L -132 0 L -147 0 L -152 -80 Q -158 -95 -150 -110 Z")
+MANE = "M 92 -150 Q 125 -200 168 -258"
+TAIL = "M -148 -128 Q -205 -110 -196 -30"
+HS = 0.8
+# feet anchors and facing: top-left, top-right, bottom-left, bottom-right (each faces away from you)
+HORSES = [(210, 820, -1), (870, 820, 1), (210, 1640, -1), (870, 1640, 1)]
 CX, CY = 540, 1120
 
 
@@ -18,24 +24,33 @@ def limb_ends(cx, cy, s):
     return [(cx - 254 * s, feet - 628 * s), (cx + 254 * s, feet - 628 * s), (cx - 161 * s, feet - 28 * s), (cx + 161 * s, feet - 28 * s)]
 
 
-def horse(gid, x, y, s=0.35, rot=0):
-    return f'<g id="{gid}"><g transform="translate({x:.0f},{y:.0f}) rotate({rot}) scale({s})">' + glow(N(HORSE, fill="#140a08", red="#C88A5A", core="#F2D8C0", sw=14, cw=5), f="glowO") + '</g></g>'
+def horse(gid, x, y, face=1, s=HS):
+    body = N(HORSE, fill="#140a08", red="#C88A5A", core="#F2D8C0", sw=10, cw=4)
+    hair = f'<path d="{MANE}" fill="none" stroke="#C88A5A" stroke-width="10" stroke-linecap="round"/><path d="{TAIL}" fill="none" stroke="#C88A5A" stroke-width="12" stroke-linecap="round"/>'
+    eye = '<circle cx="205" cy="-235" r="6" fill="#FF3B36"/>'
+    harness = '<path d="M -60 -150 L -60 -62 M 60 -150 L 60 -62" stroke="#8a6a3a" stroke-width="8"/>'
+    return f'<g id="{gid}"><g transform="translate({x:.0f},{y:.0f}) scale({face * s},{s})"><g filter="url(#glowO)">{body}{hair}</g>{harness}{eye}</g></g>'
 
 
-def rig(gid, cx=CX, cy=CY, s=0.6, ropes=True, horses=True, style="neon", dist=0.75):
-    """top-down: you spread in an X, a rope from each wrist and ankle to a horse pulling outward."""
+def rear(k):
+    x, y, face = HORSES[k]
+    return x - face * 150 * HS, y - 110 * HS
+
+
+def rig(gid, cx=CX, cy=CY, s=0.6, ropes=True, horses=True, style="neon", dist=None):
+    """you spread in an X; a rope runs from each wrist and ankle to the harness of a horse facing away from you."""
     feet = cy + 330 * s
     you = f'<g id="{gid}-you">{mascot(gid + "-m", cx, feet, s, pose=X_POSE, style=style, mouth_open=True)}</g>'
-    out = ""
-    dirs = [(-1, -1), (1, -1), (-1, 1), (1, 1)]
-    for k, ((lx, ly), (dx, dy)) in enumerate(zip(limb_ends(cx, cy, s), dirs)):
-        hx, hy = lx + dx * 300 * dist, ly + dy * 300 * dist
-        ang = math.degrees(math.atan2(dy, dx)) + 90
+    ropes_svg, horses_svg = "", ""
+    for k, (lx, ly) in enumerate(limb_ends(cx, cy, s)):
+        rx, ry = rear(k)
         if ropes:
-            out += f'<g class="{gid}-rope" id="{gid}-rope{k}">' + line(lx, ly, hx - dx * 40, hy - dy * 40, GOLD, 7) + '</g>'
+            ropes_svg += f'<line class="{gid}-rope" id="{gid}-rope{k}" x1="{lx:.0f}" y1="{ly:.0f}" x2="{rx:.0f}" y2="{ry:.0f}" stroke="{GOLD}" stroke-width="7" stroke-linecap="round"/>'
         if horses:
-            out += f'<g class="{gid}-hz" id="{gid}-h{k}">' + horse(f"{gid}-hh{k}", hx, hy, 0.3, ang) + '</g>'
-    return f'<g id="{gid}"><g filter="url(#glowG)">' + "".join(p for p in [out]) + f'</g>{you}</g>'
+            x, y, face = HORSES[k]
+            horses_svg += f'<g class="{gid}-hz" id="{gid}-h{k}">' + horse(f"{gid}-hh{k}", x, y, face) + '</g>'
+    pad = f'<rect x="{cx - 400}" y="{cy - 500}" width="800" height="1000" fill="none"/>'
+    return f'<g id="{gid}"><g filter="url(#glowG)">{pad}{ropes_svg}</g>{horses_svg}{you}</g>'
 
 
 def crowd(cls, y=1650, n=16, seed=3):
@@ -50,8 +65,13 @@ def crowd(cls, y=1650, n=16, seed=3):
 
 
 def pull(gid, t, dur, amt, ease="power2.out", cx=CX, cy=CY, s=0.8):
-    for k, (dx, dy) in enumerate([(-1, -1), (1, -1), (-1, 1), (1, 1)]):
-        ep.js(f'tl.to("#{gid}-h{k}",{{x:{dx * amt:.0f},y:{dy * amt:.0f},duration:{dur:.3f},ease:"{ease}"}},{t:.3f});')
+    """horses step outward by amt px (0 = back to rest); the ropes stay hooked to the harness."""
+    for k in range(4):
+        face = HORSES[k][2]
+        dx, dy = face * amt, (-1 if k < 2 else 1) * amt * 0.25
+        rx, ry = rear(k)
+        ep.js(f'tl.to("#{gid}-h{k}",{{x:{dx:.0f},y:{dy:.0f},duration:{dur:.3f},ease:"{ease}"}},{t:.3f});')
+        ep.js(f'tl.to("#{gid}-rope{k}",{{attr:{{x2:{rx + dx:.0f},y2:{ry + dy:.0f}}},duration:{dur:.3f},ease:"{ease}"}},{t:.3f});')
 
 
 def hand_svg(gid, x, y, s=1.4):
@@ -198,8 +218,8 @@ ep.scene("s13", s, e, rig("r13", dist=0.8), origin="50% 50%", fx=[(W(109), W(109
 tt = W(109) - 0.05
 ep.cue("whip_crack.mp3", W(104) - 0.05, 0.9)
 pull("r13", W(104), tt - W(104), 40, "power1.in")
-for k, (dx, dy) in enumerate([(-1, -1), (1, -1), (-1, 1), (1, 1)]):
-    ep.js(f'tl.to("#r13-h{k}, #r13-rope{k}",{{x:{dx * 700},y:{dy * 700},duration:0.6,ease:"power3.in"}},{tt:.3f});')
+pull("r13", tt, 0.6, 700, "power3.in")
+ep.js(f'tl.to(".r13-rope",{{opacity:0,duration:0.2}},{tt + 0.15:.3f});')
 ep.js(f'tl.to("#r13-you",{{opacity:0.25,duration:0.3}},{tt:.3f});')
 ep.flash(tt, 1.0, 0.7)
 ep.shake("#s13-shake", tt, 0.6, 26)
